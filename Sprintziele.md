@@ -1,5 +1,6 @@
 **1. Sprint – Sprintziele**
 
+***
 _**Sprintziel**_:
 Technische und organisatorische Grundlagen für die Entwicklung unserer Stundenplan-Anwendung schaffen.
 
@@ -15,9 +16,9 @@ Technische und organisatorische Grundlagen für die Entwicklung unserer Stundenp
 * Erste Ideen für das Design sammeln
 
 **3. Funktionen priorisieren**
-Minimalanforderungen (Must-haves) festlegen
-Zusätzliche Funktionen (Nice-to-haves) sammeln
-Anforderungen nach Wichtigkeit priorisieren
+* Minimalanforderungen (Must-haves) festlegen
+* Zusätzliche Funktionen (Nice-to-haves) sammeln
+* Anforderungen nach Wichtigkeit priorisieren
 
 **4. Scrum-Board erstellen**
 * GitHub-Projektboard einrichten
@@ -31,3 +32,5 @@ Anforderungen nach Wichtigkeit priorisieren
 * Erste API-Anfragen durchführen und testen
 
 _**Erwartetes Ergebnis**_: Eine lauffähige Projektgrundstruktur, eine klare Produktvision und ein priorisiertes Product Backlog als Grundlage für Sprint 2.
+
+***
