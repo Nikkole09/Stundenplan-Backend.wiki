@@ -52,7 +52,7 @@ Im Terminal in den Ordner `Stundenplan-Backend` wechseln.
 
 Unter Windows das Backend starten:
 
-`.\mvnw.cmd spring-boot:run`
+`./mvnw.cmd spring-boot:run`
 
 Bei erfolgreichem Start läuft Spring Boot standardmäßig auf Port 8080, sofern kein anderer Port konfiguriert wurde.
 
