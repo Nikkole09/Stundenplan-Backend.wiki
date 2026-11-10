@@ -12,11 +12,15 @@ Für Stundenplanprojekt
 
 ### Branch-Namenskonvention
 
-Jeder Branch enthält die Nummer und eine kurze Beschreibung der User Story.
+Jeder Branch enthält die GitHub-Issue-Nummer und eine kurze Beschreibung der User Story.
+
+Format:
+
+<Issue-Nummer>-<kurze-beschreibung>
 
 **Beispiel:**
 
-`US-1.3-klare-anleitung-fuer-die-entwicklungsumgebung`
+`213-klare-anleitung-fuer-die-entwicklungsumgebung`
 
 ### Wichtige Git-Befehle
 
