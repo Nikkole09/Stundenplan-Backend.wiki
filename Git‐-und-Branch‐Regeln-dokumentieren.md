@@ -15,8 +15,7 @@ Für Stundenplanprojekt
 Jeder Branch enthält die GitHub-Issue-Nummer und eine kurze Beschreibung der User Story.
 
 Format:
-
-<Issue-Nummer>-<kurze-beschreibung>
+Issue Nummer-kurze-beschreibung
 
 **Beispiel:**
 
