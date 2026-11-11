@@ -15,7 +15,7 @@ Für Stundenplanprojekt
 Jeder Branch enthält die GitHub-Issue-Nummer und eine kurze Beschreibung der User Story.
 
 Format:
-Issue Nummer-kurze-beschreibung
+`Issue Nummer-kurze-beschreibung`
 
 **Beispiel:**
 
@@ -36,18 +36,27 @@ Issue Nummer-kurze-beschreibung
 
 ### Commit-Regeln
 
-- Jeder Commit soll eine verständliche Nachricht haben.
-- Ein Commit soll zusammengehörige Änderungen enthalten.
-- Änderungen werden auf dem eigenen User-Story-Branch vorgenommen.
+- Jeder Commit hat eine verständliche Nachricht im Format 
+`<typ>: <Beschreibung> (#<issue-nummer>)` 
+(z. B. `docs: Git- und Branch-Regeln dokumentieren (#121)`).
+- Ein Commit enthält zusammengehörige Änderungen.
+- Änderungen werden auf dem eigenen User-Story- bzw. Feature-Branch vorgenommen.
 
-**Beispiel:**
+**Gebräuchliche Typen:**
+- feat (neue Funktionalität),
+- fix (Fehlerbehebung),
+- style (rein optische/gestalterische Änderung ohne Funktionsänderung),
+- test,
+- docs,
+- refactor.
 
-`git commit -m "docs: Git- und Branch-Regeln dokumentieren"`
 
 ### Pull-Request-Regeln
 
-- Nach Abschluss der Arbeit wird ein Pull Request erstellt.
-- Der Pull Request führt vom User-Story-Branch nach `main`.
-- Im Pull Request werden die Änderungen beschrieben.
+- Nach Abschluss der Arbeit wird ein Pull Request vom Feature-Branch nach main erstellt.
+- In der Beschreibung des Pull Requests wird durch ein Closing Keyword 
+(`Closes`, `Fixes` oder `Resolves`, gefolgt von der Issue-Nummer)
+(z.B. `Closes #121`) 
+eine  Verknüpfung zum Issue hergestellt, damit dieses nach dem Merge automatisch schließt.
 - Die Änderungen werden vor dem Merge überprüft.
-- Erst nach erfolgreicher Prüfung werden sie in `main` übernommen.
+- Der Merge erfolgt als normaler Merge-Commit (ohne Squash oder Rebase), damit die einzelnen Commit-Historien erhalten bleiben.
