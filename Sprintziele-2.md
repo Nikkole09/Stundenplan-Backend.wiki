@@ -1,9 +1,7 @@
 2.Sprintziel:
 Die Datenbank für unsere Studienplaner-Anwendung einrichten, beide Studienordnungen hinterlegen und die Anmeldung ermöglichen.
 
-1. Datenbank einrichten
-- Eine PostgreSQL-Datenbank erstellen
-
+1. Datenbank einrichten mit echten Daten
 2. Studienordnungen hinterlegen
 - Die Studien- und Prüfungsordnungen (StuPO) von 2024 und 2014 in der Datenbank speichern
 - Für beide Studienordnungen erfassen, welche Module dazugehören  und welche Voraussetzungen gelten
