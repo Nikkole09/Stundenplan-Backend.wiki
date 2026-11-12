@@ -17,5 +17,7 @@ Die Datenbank für unsere Studienplaner-Anwendung einrichten, beide Studienordnu
 5. Konten für Professor anlegen
 - Admins ermöglichen, Konten für Professor zu erstellen
 - Ein Passwort für die erste Anmeldung vergeben
-Erwartetes Ergebnis
+
+
+Erwartetes Ergebnis:
 Die Anwendung ist mit der Datenbank verbunden und kann für beide Studienordnungen den passenden Modulkatalog liefern. Nutzer können sich registrieren und anmelden. Admins können Konten für Professor mit einem Passwort für die erste Anmeldung anlegen.
